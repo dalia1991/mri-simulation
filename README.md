@@ -1,2 +1,2 @@
 # mri-simulation
-this atrial to refine my understanding through simulations
+I'm trying to consolidate my understanding through simulations
